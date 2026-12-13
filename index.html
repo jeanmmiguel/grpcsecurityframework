@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gRPC Security Framework</title>
+<meta name="claude:search" content="Mapa interativo bilíngue (português e inglês) em árvore, no estilo OSINT Framework, sobre segurança de gRPC e gRPC-Web: técnicas de teste, ecossistema (HTTP/2, Protobuf, proxies, autenticação), ferramentas de pentest, CVEs, ataques, mitigações e literatura. Tem busca, filtros por tipo, visão em tabela e modo de edição com exportação dos dados.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">◈</span>
+    <div>
+      <h1 id="title">gRPC Security Framework</h1>
+      <p id="subtitle"></p>
+    </div>
+  </div>
+
+  <div class="search">
+    <input id="q" type="search" data-i18n-ph="search" autocomplete="off">
+  </div>
+
+  <div class="tools">
+    <div class="seg" role="tablist">
+      <button id="v-tree" class="on" role="tab" data-i18n="tree"></button>
+      <button id="v-table" role="tab" data-i18n="table"></button>
+    </div>
+    <button id="btn-expand" data-i18n-title="expandAll">⊞</button>
+    <button id="btn-collapse" data-i18n-title="collapseAll">⊟</button>
+    <button id="btn-data" data-i18n="data" data-i18n-title="dataTip"></button>
+    <button id="btn-edit" class="toggle" data-i18n="edit" data-i18n-title="editTip"></button>
+    <div class="seg lang" role="group" aria-label="Language">
+      <button id="l-pt">PT</button>
+      <button id="l-en">EN</button>
+    </div>
+  </div>
+</header>
+
+<div id="banner" class="banner" hidden></div>
+
+<div class="filters" id="filters">
+  <div id="typechips" class="chips" role="group"></div>
+  <label class="phase" id="phasewrap" hidden><span data-i18n="phase"></span>
+    <select id="phase"></select>
+  </label>
+  <span id="activefilters"></span>
+  <button id="btn-clear" class="link" hidden data-i18n="clear"></button>
+</div>
+
+<main>
+  <section id="canvas">
+    <div id="treewrap"><svg id="svg" xmlns="http://www.w3.org/2000/svg"><g id="edges"></g><g id="nodes"></g></svg></div>
+    <div id="tablewrap" hidden></div>
+    <div id="empty" class="empty" hidden data-i18n="empty"></div>
+    <div class="zoom" id="zoom">
+      <button id="z-in" data-i18n-title="zoomIn">+</button>
+      <button id="z-out" data-i18n-title="zoomOut">−</button>
+      <button id="z-reset" data-i18n-title="zoomReset">⟲</button>
+    </div>
+  </section>
+  <aside id="detail" aria-live="polite"></aside>
+</main>
+
+<footer>
+  <span id="status"></span>
+  <span id="localstate"></span>
+</footer>
+
+<div id="modal-root"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
