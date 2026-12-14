@@ -110,6 +110,15 @@
   const typeLabel = t => (LANG === 'en' && DATA.types[t].label_en) || DATA.types[t].label;
   const phaseLabel = k => (LANG === 'en' && DATA.phases_en && DATA.phases_en[k]) || DATA.phases[k] || k;
   const metaText = k => (LANG === 'en' && DATA.meta[k + '_en']) || DATA.meta[k] || '';
+    // Créditos (autor e orientador) com links, configurados em meta.credits no data.js
+  const credits = both => {
+    const cs = DATA.meta.credits;
+    if (!cs || !cs.length) return null;
+    return h('div', { class: 'credits' }, cs.map(c => h('div', { class: 'credit' },
+      h('b', null, c.name), ' ',
+      h('span', { class: 'role' }, '· ' + (both ? [c.role, c.role_en].filter(Boolean).join(' / ') : ((LANG === 'en' && c.role_en) || c.role || ''))), ' ',
+      (c.links || []).filter(l => safeUrl(l.url)).map(l => h('a', { href: l.url, target: '_blank', rel: 'noopener noreferrer' }, l.label)))));
+  };
   const hasPh = () => !!(DATA && DATA.phases);
   const getTxt = (n, k) => LANG === 'en' ? ((n.en && n.en[k]) || '') : (n[k] || '');
   function setTxt(n, k, v) {
@@ -437,6 +446,7 @@
     box.replaceChildren(
       h('h2', null, DATA.meta.title),
       metaText('about') ? h('div', { class: 'about' }, metaText('about')) : null,
+      credits(),
       h('div', { class: 'desc' }, tr(DATA.tree, 'desc') || ''),
       h('h3', null, T('contents')),
       h('div', { class: 'stats' }, Object.entries(DATA.types).filter(([k]) => counts[k]).map(([k, v]) =>
@@ -707,6 +717,7 @@
         h('h2', null, DATA.meta.title),
         DATA.meta.about ? h('p', { class: 'about' }, DATA.meta.about) : null,
         DATA.meta.about_en ? h('p', { class: 'about' }, DATA.meta.about_en) : null,
+        credits(true),
         h('p', null, 'Escolha o idioma · Choose your language'),
         h('div', { class: 'opts' },
           h('button', { onclick: () => choose('pt') }, 'Português', h('small', null, 'Conteúdo em português')),
