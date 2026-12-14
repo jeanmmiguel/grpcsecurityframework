@@ -3,11 +3,72 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>gRPC Security Framework</title>
-<meta name="claude:search" content="Mapa interativo bilíngue (português e inglês) em árvore, no estilo OSINT Framework, sobre segurança de gRPC e gRPC-Web: técnicas de teste, ecossistema (HTTP/2, Protobuf, proxies, autenticação), ferramentas de pentest, CVEs, ataques, mitigações e literatura. Tem busca, filtros por tipo, visão em tabela e modo de edição com exportação dos dados.">
+<title>gRPC Security Framework — Pentest, CVEs e ferramentas de segurança gRPC / gRPC-Web</title>
+<meta name="description" content="Mapa interativo e bilíngue (PT/EN) de segurança gRPC e gRPC-Web: metodologia de pentest, ferramentas, CVEs, ataques, mitigações, Protobuf, HTTP/2, Envoy e literatura. Interactive gRPC security map: pentest methodology, tools, CVEs, attacks and mitigations.">
+<meta name="keywords" content="segurança gRPC, pentest gRPC, teste de intrusão gRPC, gRPC-Web, CVE gRPC, vulnerabilidades gRPC, Protobuf, HTTP/2, Server Reflection, grpcurl, Burp Suite gRPC, Envoy, mTLS, JWT, STRIDE, OWASP API, gRPC security, gRPC pentest, gRPC penetration testing, gRPC vulnerabilities, gRPC CVE, gRPC security testing, Protocol Buffers security, gRPC security tools, gRPC attack surface, gRPC threat modeling">
+<meta name="author" content="Jean Carlos Martins Miguel">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://grpcsecurityframework.com/">
+<link rel="alternate" hreflang="pt" href="https://grpcsecurityframework.com/#pt">
+<link rel="alternate" hreflang="en" href="https://grpcsecurityframework.com/#en">
+<link rel="alternate" hreflang="x-default" href="https://grpcsecurityframework.com/">
+<meta name="theme-color" content="#0f172a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="gRPC Security Framework">
+<meta property="og:title" content="gRPC Security Framework — gRPC / gRPC-Web pentest, CVEs and tools">
+<meta property="og:description" content="Mapa interativo PT/EN: metodologia de pentest, ferramentas, CVEs, ataques e mitigações para gRPC e gRPC-Web. Interactive map of gRPC security: pentest methodology, tools, CVEs, attacks and mitigations.">
+<meta property="og:url" content="https://grpcsecurityframework.com/">
+<meta property="og:image" content="https://grpcsecurityframework.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="gRPC Security Framework">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="gRPC Security Framework">
+<meta name="twitter:description" content="Interactive PT/EN map of gRPC and gRPC-Web security: pentest methodology, tools, CVEs, attacks, mitigations.">
+<meta name="twitter:image" content="https://grpcsecurityframework.com/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://grpcsecurityframework.com/#website",
+      "url": "https://grpcsecurityframework.com/",
+      "name": "gRPC Security Framework",
+      "inLanguage": ["pt-BR", "en"],
+      "description": "Mapa interativo bilíngue de segurança gRPC e gRPC-Web. Interactive bilingual map of gRPC and gRPC-Web security."
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://grpcsecurityframework.com/#about",
+      "headline": "gRPC Security Framework: pentest methodology for gRPC applications",
+      "about": ["gRPC security", "gRPC-Web", "penetration testing", "Protocol Buffers", "HTTP/2", "CVE", "threat modeling STRIDE"],
+      "keywords": "segurança gRPC, pentest gRPC, gRPC-Web, CVE gRPC, Protobuf, gRPC security, gRPC penetration testing, gRPC vulnerabilities",
+      "inLanguage": ["pt-BR", "en"],
+      "author": { "@type": "Person", "name": "Jean Carlos Martins Miguel", "affiliation": { "@type": "CollegeOrUniversity", "name": "Universidade Tecnológica Federal do Paraná (UTFPR), Campo Mourão" } },
+      "contributor": { "@type": "Person", "name": "Rodrigo Campiolo", "jobTitle": "Orientador / Advisor" },
+      "isPartOf": { "@id": "https://grpcsecurityframework.com/#website" },
+      "dateModified": "2026-12-13"
+    }
+  ]
+}
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<noscript>
+  <main style="max-width:760px;margin:40px auto;padding:0 20px;font-family:system-ui,sans-serif;line-height:1.6">
+    <h1>gRPC Security Framework</h1>
+    <p>Este site precisa de JavaScript para exibir o mapa interativo. / This site needs JavaScript to display the interactive map.</p>
+    <h2>Segurança gRPC e gRPC-Web (PT)</h2>
+    <p>Mapa de pesquisa sobre segurança de aplicações gRPC e gRPC-Web, baseado na dissertação de mestrado de Jean Carlos Martins Miguel (PPGCC-CM/UTFPR Campo Mourão), sob orientação do Prof. Dr. Rodrigo Campiolo. Reúne técnicas de pentest, ferramentas (grpcurl, Burp Suite, Wireshark, fuzzers), CVEs, ataques, mitigações, modelagem de ameaças STRIDE e literatura sobre Protobuf, HTTP/2, proxies (Envoy, NGINX, Istio) e autenticação (JWT, mTLS).</p>
+    <h2>gRPC security (EN)</h2>
+    <p>Research map on gRPC and gRPC-Web application security, based on the master's dissertation of Jean Carlos Martins Miguel (PPGCC-CM/UTFPR Campo Mourão), advised by Prof. Dr. Rodrigo Campiolo. It covers gRPC penetration testing techniques, tools (grpcurl, Burp Suite, Wireshark, fuzzers), CVEs, attacks, mitigations, STRIDE threat modeling and literature on Protocol Buffers, HTTP/2, proxies (Envoy, NGINX, Istio) and authentication (JWT, mTLS).</p>
+  </main>
+</noscript>
 
 <header class="top">
   <div class="brand">
