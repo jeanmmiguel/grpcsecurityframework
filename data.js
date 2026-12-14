@@ -7,7 +7,26 @@ window.GRPC_MAP = {
     "subtitle_en": "Research map — security of the gRPC / gRPC-Web ecosystem",
     "about": "Este framework é baseado na dissertação de mestrado de Jean Carlos Martins Miguel (PPGCC-CM/UTFPR Campo Mourão), sob orientação do Prof. Dr. Rodrigo Campiolo: «Metodologia de pentest para aplicações gRPC».",
 "about_en": "This framework is based on the master's dissertation of Jean Carlos Martins Miguel (PPGCC-CM/UTFPR Campo Mourão), advised by Prof. Dr. Rodrigo Campiolo: “Pentest methodology for gRPC applications”.",
-    "storageKey": "grpcmap-noptes.v2"
+        "credits": [
+      {
+        "name": "Jean Carlos Martins Miguel",
+        "role": "Autor",
+        "role_en": "Author",
+        "links": [
+          { "label": "LinkedIn", "url": "https://www.linkedin.com/in/jeancmmiguel" },
+          { "label": "Lattes", "url": "https://busca-cv-lattes.cnpq.br/curriculo/3782282929687519" }
+        ]
+      },
+      {
+        "name": "Prof. Dr. Rodrigo Campiolo",
+        "role": "Orientador",
+        "role_en": "Advisor",
+        "links": [
+          { "label": "Lattes", "url": "https://busca-cv-lattes.cnpq.br/curriculo/2822469089227391" }
+        ]
+      }
+    ],
+     "storageKey": "grpcmap-noptes.v2"
   },
   "types": {
     "cat": {
