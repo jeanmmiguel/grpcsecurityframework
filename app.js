@@ -443,7 +443,7 @@
         h('span', { class: 'chip' + (state.types.has(k) ? ' on' : ''), onclick: () => toggleType(k) },
           h('span', { class: 'L', style: { background: v.color } }, v.letter), typeLabel(k), h('span', { class: 'n' }, counts[k])))),
       h('h3', null, T('howTo')),
-      h('ul', { class: 'howto' }, T('howto').map(x => h('li', null, x))),
+      h('ul', { class: 'howto' }, T('howto').slice(0, EDITABLE ? 5 : 3).map(x => h('li', null, x))),
       h('p', { class: 'crumbs' }, T('updated') + (DATA.meta.updated || '—')));
   }
 
