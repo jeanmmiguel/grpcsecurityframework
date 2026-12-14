@@ -5,9 +5,8 @@ window.GRPC_MAP = {
     "title": "gRPC Security Framework",
     "subtitle": "Mapa de pesquisa — segurança do ecossistema gRPC / gRPC-Web",
     "subtitle_en": "Research map — security of the gRPC / gRPC-Web ecosystem",
-    "about": "Este framework é baseado na dissertação de mestrado de Jean (PPGCC/UTFPR Campo Mourão): «Metodologia de pentest para aplicações gRPC».",
-    "about_en": "This framework is based on Jean's master's dissertation (PPGCC/UTFPR Campo Mourão): “Pentest methodology for gRPC applications”.",
-    "updated": "2026-12-13",
+    "about": "Este framework é baseado na dissertação de mestrado de Jean Carlos Martins Miguel (PPGCC-CM/UTFPR Campo Mourão), sob orientação do Prof. Dr. Rodrigo Campiolo: «Metodologia de pentest para aplicações gRPC».",
+"about_en": "This framework is based on the master's dissertation of Jean Carlos Martins Miguel (PPGCC-CM/UTFPR Campo Mourão), advised by Prof. Dr. Rodrigo Campiolo: “Pentest methodology for gRPC applications”.",
     "storageKey": "grpcmap-noptes.v2"
   },
   "types": {
