@@ -13,12 +13,3 @@ Exemplo de CVE novo (dentro de `children` de "CVEs"):
       "links": [{ "label": "NVD", "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-0000" }],
       "en": { "desc": "English description." } }
 
-Alternativa: botão «✎ Editar» no site → «Dados → Exportar» → substitua o `data.js`.
-
-## Publicar (GitHub Pages)
-1. Crie um repositório público no GitHub e envie estes 5 arquivos para a raiz.
-2. Settings → Pages → Deploy from a branch → `main` / `(root)`.
-3. Em Pages → Custom domain, informe `grpcsecurityframework.com` e marque Enforce HTTPS.
-4. No registrador do domínio, crie 4 registros A para `@` (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) e um CNAME `www` → `SEU-USUARIO.github.io`.
-5. Aguarde a propagação do DNS (minutos a horas).
-Link direto por idioma: `/#pt` e `/#en`.
